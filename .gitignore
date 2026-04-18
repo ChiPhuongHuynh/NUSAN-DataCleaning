@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data (not tracked — provide your own)
+data/
+splits/
+
+# Model checkpoints and saved arrays
+runs/
+*.pt
+*.pth
+*.npy
+
+# Images and archives
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
